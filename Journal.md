@@ -1,4 +1,11 @@
-# Parts
+## TO-DO
+
+* Calculate MFB resistor and capacitor values
+* Make schematics
+* Get it tested in LTSpice
+* Create PCB and production files
+* Figure out how to buy it for real world testing and pray that it works first time
+
 
 ## Microphone
 * ### ECM vs MEMS
