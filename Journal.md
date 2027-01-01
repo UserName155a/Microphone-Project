@@ -20,10 +20,6 @@
 >
 > From what I know, electromagnetic noise is around 60 hertz for us in NY and voices can stretch up to ~20k hertz
 >
-> Formula for cutoff thresholds:
->
-> F_c = (1)/(2(pi)RC)
->
 > For the filters, I think using MFB (multi-feedback) filters are a good choice as the drop off is sharp compared to passive filters. 
 
 * ### Low-pass
