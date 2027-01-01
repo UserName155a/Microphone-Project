@@ -31,6 +31,12 @@
 >
 > Radio signals are around and over 50k hertz but human voice only reaches up to ~23k hertz so ~23k hertz should be enough.
 
+## Notch filter at 120 and 180 hertz
+>
+> The electric hum at 60hz from US AC wires is often accompanied by the 120 and 180 hertz.
+>
+> The Twin-T notch filter can be used to remove or nullify this hum, but it would effect the vocals. Because of this, I won't be implementing this.
+
 ## 3.5mm headphone jack
 >
 > A place to plug a wired headset/earphones in to listen to raw audio
@@ -47,9 +53,15 @@
 * ### Charging
 >
 > I'll be using the MCP73831T-2ACI/OT from Microchip Technologies on [DigiKey](https://www.digikey.com/short/fnnjpc3f) to charge the LiPo battery I'll use this this device as it is really inconvenient to take out the battery to charge.
+>
+> This system should also function without a LiPo by running off
 
 * ### Voltage regulation
 
 > I'll use the MCP1700-3302E/TO from Microchip Technologies on [DigiKey](https://www.digikey.com/short/n82bzdtd) (lots of Microchip it seems) for the linear regulator as it is the simplest option.
 
 
+
+> It would be nice if I can buy a premade board for cheap that has the charging IC and the voltage regulator as to avoid soldering SMT components (especially the USB port)
+>
+> Or I can get them at JLCPCB with the PCB + Assembly as a separate board so I don't need to buy the power related parts repeatatively
