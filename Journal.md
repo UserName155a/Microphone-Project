@@ -41,7 +41,7 @@
 
 ## Known caveats 
 >
-> There will definitely have noticeable background noise as they will share
+> There will definitely have noticeable background noise as they (background noise) will share frequency with vocals.
 
 ## Power
 * ### Charging
