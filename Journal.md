@@ -17,31 +17,39 @@
 >
 > F_c = (1)/(2(pi)RC)
 >
+> For the filters, I think using MFB (multi-feedback) filters are a good choice as the drop off is sharp compared to passive filters. 
+
 * ### Low-pass
 >
 > Allows signal under a certain threshold to pass while blocking ones over said threshold.
 >
 > Since electric hums are around 60 hertz and human voice ends at ~90 hertz, I think a cutoff at ~80 hertz is enough for voices to be heard at low frequencies
->
+
 * ### High-pass
 >
 > Allows signal above a certain threshold to pass while blocking ones under said threshold.
 >
 > Radio signals are around and over 50k hertz but human voice only reaches up to ~23k hertz so ~23k hertz should be enough.
+
+## 3.5mm headphone jack
 >
-## Pre-amp
+> A place to plug a wired headset/earphones in to listen to raw audio
 >
-> The electricity that comes out of the mic is very small so I need something to increase power to a usable level, which is what the pre-amp is for.
+> There will be a potentiometer so you can tune volume up or down so you don't pop your ear drums
 >
-> I'm keeping my eyes on the MCP6002 (MCP6002-I/P) from Microchip Technologies on [DigiKey](https://www.digikey.com/short/42wzb549)
+> You can also have a TRRS to TRRS connector for this so you can connect to devices.
+
+## Known caveats 
 >
-> This pre-amp also turns out to be a op-amp, which allows me to not worry about designing or implementing a filter circuit that I actually barely understand.
->
+> There will definitely have noticeable background noise as they will share
+
 ## Power
 * ### Charging
 >
 > I'll be using the MCP73831T-2ACI/OT from Microchip Technologies on [DigiKey](https://www.digikey.com/short/fnnjpc3f) to charge the LiPo battery I'll use this this device as it is really inconvenient to take out the battery to charge.
->
+
 * ### Voltage regulation
->
-> I'll use the MCP1700-3302E/TO from Microchip Technologies on [DigiKey](https://www.digikey.com/short/n82bzdtd) (lots of Microchip it seems) for the linear regulator as it is the simplest option
+
+> I'll use the MCP1700-3302E/TO from Microchip Technologies on [DigiKey](https://www.digikey.com/short/n82bzdtd) (lots of Microchip it seems) for the linear regulator as it is the simplest option.
+
+
